@@ -1,5 +1,6 @@
 # eq-ane
 Yeah it's AI Slop.
+
 10-band parametric equalizer + reverb for Linux, built on PipeWire.
 
 Written in C with no external dependencies beyond libpipewire and math.h.
