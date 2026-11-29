@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eq-ane</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>eq-ane</h1>
+    <select id="presets"><option value="">— preset —</option></select>
+    <select id="theme">
+      <option value="">white</option>
+      <option value="warm">warm</option>
+      <option value="dark">dark</option>
+      <option value="rosepine">rosépine</option>
+    </select>
+    <button id="bypass">bypass</button>
+  </header>
+  <canvas id="spectrum" width="700" height="180"></canvas>
+  <section id="eq">
+    <h2>EQ</h2>
+    <div id="eq-sliders"></div>
+  </section>
+  <section id="reverb">
+    <h2>Reverb</h2>
+    <div id="reverb-sliders"></div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
